@@ -1,0 +1,28 @@
+.tabla-info {
+  width: 70%;
+  margin: 15px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+.tabla-info th,
+.tabla-info td {
+  border: 1px solid #ccc;
+  padding: 6px; 
+  text-align: center;
+}
+
+.tabla-info thead {
+  background-color: #1C69A8;
+  color: white;
+  font-size: 13px;
+}
+
+.tabla-info tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.tabla-info tbody tr:hover {
+  background-color: #ddd;
+}
